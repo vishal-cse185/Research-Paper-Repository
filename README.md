@@ -24,6 +24,18 @@ The Research Paper Repository is a Java-based application developed using JDBC t
 
 ---
 
-## 🗄️ Database Details
+## 🗄️ Database Structure
 
 ### Database Name:
+research_repo
+
+### Table: papers
+
+```sql
+CREATE TABLE papers (
+    id INT AUTO_INCREMENT PRIMARY KEY, -- Unique ID
+    title VARCHAR(255),                -- Paper title
+    author VARCHAR(100),               -- Author name
+    year INT,                          -- Publication year
+    domain VARCHAR(100)                -- Field (AI, ML, etc.)
+);
